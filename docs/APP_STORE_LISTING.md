@@ -18,46 +18,38 @@
 
 ## What's New (1.2.0)
 
-Paste into "What's New in This Version" for each locale.
+Submitted to App Store Connect on 2026-11-30. Paste into "What's New in This Version" for each locale.
 
 **EN**
 ```
-New in Helvetra 1.2:
-
-* Five new languages: Albanian, Portuguese, Spanish, Croatian and Serbian
-* Formal or informal address for these languages and for Romansh
-* Your Helvetra+ plan from helvetra.ch now works in the app when you sign in
-* The app now shows the current free plan limits
+What's new in Helvetra 1.2:
+* Five new languages: Albanian, Portuguese, Spanish, Croatian and Serbian. Translate to and from all of them, in any combination with the other languages.
+* Choose formal or informal address for the new languages and for Romansh, just like for German, French and Italian.
+* Already subscribed to Helvetra+ on helvetra.ch? Sign in and your plan now works in the app too.
 ```
 
 **DE**
 ```
 Neu in Helvetra 1.2:
-
-* Fünf neue Sprachen: Albanisch, Portugiesisch, Spanisch, Kroatisch und Serbisch
-* Förmliche oder informelle Anrede für diese Sprachen und für Rätoromanisch
-* Dein Helvetra+ Abo von helvetra.ch gilt jetzt auch in der App, wenn du dich anmeldest
-* Die App zeigt die aktuellen Limiten des Gratis-Abos
+* Fünf neue Sprachen: Albanisch, Portugiesisch, Spanisch, Kroatisch und Serbisch. Übersetze aus und in alle diese Sprachen, kombinierbar mit allen anderen.
+* Wähle förmliche oder informelle Anrede für die neuen Sprachen und für Rätoromanisch, wie bei Deutsch, Französisch und Italienisch.
+* Schon Helvetra+ auf helvetra.ch abonniert? Melde dich an, und dein Abo gilt jetzt auch in der App.
 ```
 
 **FR**
 ```
 Nouveautés de Helvetra 1.2 :
-
-* Cinq nouvelles langues : albanais, portugais, espagnol, croate et serbe
-* Vouvoiement ou tutoiement pour ces langues et pour le romanche
-* Votre abonnement Helvetra+ de helvetra.ch fonctionne désormais dans l'app une fois connecté
-* L'app affiche les limites actuelles de l'offre gratuite
+* Cinq nouvelles langues : albanais, portugais, espagnol, croate et serbe. Traduisez depuis et vers toutes ces langues, combinables avec toutes les autres.
+* Choisissez le vouvoiement ou le tutoiement pour les nouvelles langues et pour le romanche, comme pour l'allemand, le français et l'italien.
+* Déjà abonné·e à Helvetra+ sur helvetra.ch ? Connectez-vous, et votre abonnement fonctionne désormais aussi dans l'app.
 ```
 
 **IT**
 ```
 Novità di Helvetra 1.2:
-
-* Cinque nuove lingue: albanese, portoghese, spagnolo, croato e serbo
-* Forma di cortesia o informale per queste lingue e per il romancio
-* Il tuo abbonamento Helvetra+ di helvetra.ch ora funziona anche nell'app dopo l'accesso
-* L'app mostra i limiti attuali del piano gratuito
+* Cinque nuove lingue: albanese, portoghese, spagnolo, croato e serbo. Traduci da e verso tutte queste lingue, in qualsiasi combinazione con le altre.
+* Scegli la forma di cortesia o informale per le nuove lingue e per il romancio, come per tedesco, francese e italiano.
+* Hai già un abbonamento Helvetra+ su helvetra.ch? Accedi e il tuo piano ora funziona anche nell'app.
 ```
 
 ---
