@@ -1247,6 +1247,8 @@ struct LanguagePickerSheet: View {
 struct SubscriptionView: View {
     @Environment(\.dismiss) private var dismiss
     @ObservedObject private var storeService = StoreService.shared
+    @ObservedObject private var usageService = UsageService.shared
+    @State private var showLogin: Bool = false
     @State private var isYearly: Bool = true
     @State private var isPurchasing: Bool = false
     @State private var purchaseError: String?
@@ -1390,6 +1392,14 @@ struct SubscriptionView: View {
                     }
                     .padding(.top, Spacing.sm)
 
+                    // Existing subscribers sign in with their Helvetra account instead of buying again
+                    Button(action: { showLogin = true }) {
+                        Text(L10n.subscriptionSignInExisting)
+                            .font(Typography.labelMedium)
+                            .foregroundStyle(Colors.textSecondaryAdaptive)
+                            .multilineTextAlignment(.center)
+                    }
+
                     // Error message
                     if let error = purchaseError {
                         Text(error)
@@ -1428,6 +1438,12 @@ struct SubscriptionView: View {
                 if storeService.products.isEmpty {
                     await storeService.loadProducts()
                 }
+            }
+            .sheet(isPresented: $showLogin, onDismiss: {
+                // Close the upgrade screen once the signed-in account already has Helvetra+
+                if usageService.isPlus { dismiss() }
+            }) {
+                LoginView()
             }
         }
     }
@@ -1589,6 +1605,9 @@ struct SettingsView: View {
 
                 // Account section
                 SettingsSection(title: L10n.accountTitle) {
+                    // Usage first, so the account and upgrade actions sit together below it
+                    UsageBarView(usageService: usageService)
+
                     if authService.isAuthenticated, let user = authService.currentUser {
                         // Signed in state
                         SettingsRow(
@@ -1619,9 +1638,6 @@ struct SettingsView: View {
                             .padding(.vertical, Spacing.xs)
                         }
                     }
-
-                    // Usage bar (shown for all users)
-                    UsageBarView(usageService: usageService)
 
                     if !usageService.isPlus {
                         Button(action: { showSubscription = true }) {
@@ -2344,7 +2360,7 @@ struct LoginView: View {
                     if let errorText {
                         Text(errorText)
                             .font(Typography.bodySmall)
-                            .foregroundStyle(.red)
+                            .foregroundStyle(Colors.swissRed)
                     }
 
                     Button(action: submit) {
@@ -2357,8 +2373,8 @@ struct LoginView: View {
                         }
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, Spacing.sm)
-                        .background(Colors.swissRed.opacity(canSubmit ? 1 : 0.5))
-                        .foregroundStyle(.white)
+                        .background(canSubmit ? Colors.swissRed : Colors.surfaceAdaptive)
+                        .foregroundStyle(canSubmit ? Color.white : Colors.textSecondaryAdaptive)
                         .clipShape(RoundedRectangle(cornerRadius: Spacing.buttonRadius))
                     }
                     .disabled(!canSubmit)

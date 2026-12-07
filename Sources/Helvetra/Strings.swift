@@ -110,6 +110,7 @@ enum L10n {
     static let subscribe = NSLocalizedString("subscription.subscribe", comment: "")
     static let currentPlanLabel = NSLocalizedString("subscription.current.plan", comment: "")
     static let restorePurchases = NSLocalizedString("subscription.restore", comment: "")
+    static let subscriptionSignInExisting = NSLocalizedString("subscription.signInExisting", comment: "")
     static let noPurchasesFound = NSLocalizedString("subscription.restore.none", comment: "")
     static let subscriptionLoading = NSLocalizedString("subscription.loading", comment: "")
     static let subscriptionLoadFailed = NSLocalizedString("subscription.load.failed", comment: "")

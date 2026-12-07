@@ -98,6 +98,7 @@
 "subscription.subscribe" = "Abbonati";
 "subscription.current.plan" = "Piano attuale";
 "subscription.restore" = "Ripristina acquisti";
+"subscription.signInExisting" = "Hai già un abbonamento? Accedi con il tuo account Helvetra";
 "subscription.restore.none" = "Nessun acquisto trovato";
 "subscription.loading" = "Caricamento abbonamenti...";
 "subscription.load.failed" = "Impossibile caricare gli abbonamenti. Verifica la connessione e riprova.";
